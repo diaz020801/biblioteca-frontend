@@ -1,0 +1,5 @@
+Este archivo es un texto de demostración para el capítulo "La tortuga gigante". Aquí debe colocarse el texto real del cuento, que es de dominio público. Mientras tanto, este contenido de relleno sirve para probar el lector con un archivo cargado desde la carpeta assets.
+
+La historia de este capítulo transcurre en la selva, donde un hombre enfermo viaja a vivir al monte por consejo de los médicos. Este párrafo de relleno permite verificar que el desplazamiento del texto, el guardado de progreso y los marcadores funcionan correctamente con contenido cargado desde archivo.
+
+Cuando el equipo coloque aquí el texto completo del cuento, el lector lo mostrará sin ningún cambio en el código, porque la referencia asset:// ya apunta a este archivo. También puedes probar el cambio de tema (claro, oscuro, sepia) y el ajuste de tamaño de letra sobre este texto.

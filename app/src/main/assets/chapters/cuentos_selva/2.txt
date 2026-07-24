@@ -1,0 +1,5 @@
+Este archivo es un texto de demostración para el capítulo "Las medias de los flamencos". Aquí debe colocarse el texto real del cuento, que es de dominio público. Este contenido de relleno existe solo para probar la carga de capítulos desde assets.
+
+En este capítulo, los animales de la selva organizan un gran baile y los flamencos, preocupados por su aspecto, buscan unas medias especiales para lucir en la fiesta. Este párrafo de relleno permite comprobar la navegación entre capítulos con el selector del encabezado y los botones de anterior y siguiente.
+
+Reemplaza este archivo por el texto completo del cuento cuando esté disponible. El lector guardará automáticamente el punto exacto donde te quedaste leyendo, incluso si cierras la aplicación.

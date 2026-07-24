@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Invoke-WebRequest -Uri \"https://raw.githubusercontent.com/gradle/gradle/v8.9.0/gradle/wrapper/gradle-wrapper.jar\" -OutFile \"D:\\\\claude\\\\Biblioteca\\\\gradle\\\\wrapper\\\\gradle-wrapper.jar\"; \\(Get-Item \"D:\\\\claude\\\\Biblioteca\\\\gradle\\\\wrapper\\\\gradle-wrapper.jar\"\\).Length)",
+      "PowerShell($jdk = $null; try { $jdk = \\(Get-Command java -ErrorAction Stop\\).Source } catch {}; \"java: $jdk\"; $sdkCandidates = @\\(\"$env:LOCALAPPDATA\\\\Android\\\\Sdk\", \"C:\\\\Users\\\\Jorge Ancco\\\\AppData\\\\Local\\\\Android\\\\Sdk\", \"$env:ANDROID_HOME\"\\); foreach \\($c in $sdkCandidates\\) { if \\($c -and \\(Test-Path $c\\)\\) { \"SDK: $c\" } }; $studioJbr = \"C:\\\\Program Files\\\\Android\\\\Android Studio\\\\jbr\\\\bin\\\\java.exe\"; if \\(Test-Path $studioJbr\\) { \"studio-jbr: $studioJbr\" })",
+      "PowerShell($env:JAVA_HOME = \"C:\\\\Program Files\\\\Android\\\\Android Studio\\\\jbr\"; Set-Location \"D:\\\\claude\\\\Biblioteca\"; .\\\\gradlew.bat assembleDebug --no-daemon 2>&1 | Select-Object -Last 60)",
+      "PowerShell($c = Get-Content \"C:\\\\Users\\\\JORGEA~1\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--claude-Biblioteca\\\\0755f78a-4626-4153-8004-0e6330193fa9\\\\tasks\\\\bteot24nt.output\"; $idx = \\($c | Select-String -Pattern \"^e:\" | Select-Object -First 1\\).LineNumber; $c[\\($idx-1\\)..\\([Math]::Min\\($idx+30, $c.Count-1\\)\\)])",
+      "PowerShell($env:JAVA_HOME = \"C:\\\\Program Files\\\\Android\\\\Android Studio\\\\jbr\"; Set-Location \"D:\\\\claude\\\\Biblioteca\"; .\\\\gradlew.bat assembleDebug --no-daemon 2>&1 | Select-Object -Last 40)",
+      "PowerShell(Get-Content *)"
+    ]
+  }
+}

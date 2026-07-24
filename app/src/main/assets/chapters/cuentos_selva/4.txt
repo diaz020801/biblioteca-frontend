@@ -1,0 +1,5 @@
+Este archivo es un texto de demostración para el capítulo "La guerra de los yacarés". Aquí debe colocarse el texto real del cuento, que es de dominio público. Este contenido de relleno existe solo para probar la carga de capítulos desde assets.
+
+En este capítulo, los yacarés del río defienden su hogar cuando los hombres llegan con barcos que espantan a los peces. Este párrafo de relleno permite verificar que el porcentaje leído y el tiempo restante estimado se calculan correctamente al avanzar por el último capítulo del libro.
+
+Al ser el capítulo final, el botón de "siguiente" queda deshabilitado y el progreso del libro puede llegar al cien por ciento. Reemplaza este archivo por el texto completo del cuento cuando esté disponible.

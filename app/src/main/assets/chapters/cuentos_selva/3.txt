@@ -1,0 +1,5 @@
+Este archivo es un texto de demostración para el capítulo "El loro pelado". Aquí debe colocarse el texto real del cuento, que es de dominio público. Este contenido de relleno existe solo para probar la carga de capítulos desde assets.
+
+El protagonista de este capítulo es un loro parlanchín que vive con una familia y protagoniza un enfrentamiento con un tigre de la selva. Este párrafo de relleno sirve para probar la función de marcadores: agrega uno desde la barra inferior del lector y verifica que aparezca en la lista.
+
+Cuando el texto real esté en este archivo, la experiencia de lectura será completa. También puedes probar aquí la narración con voz (Voz IA), que lee el contenido del capítulo en voz alta usando el motor de texto a voz del dispositivo.
